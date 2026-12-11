@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Especialidades | Vitalmed</title>
+<meta name="description" content="Conocé las especialidades de Vitalmed: clínica médica, pediatría, cardiología y kinesiología. Qué atendemos y cuándo consultar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.pills{display:flex;flex-wrap:wrap;gap:12px;list-style:none;margin:0;padding:0}
+.pills a{display:inline-block;text-decoration:none;font-weight:600;padding:10px 20px;border:2px solid rgba(255,255,255,.7);border-radius:999px;transition:background .2s,color .2s}
+.pills a:hover{background:var(--blanco);color:var(--azul-oscuro)}
+.detail{background:var(--blanco)}
+.detail.alt{background:var(--azul-claro)}
+.detail .container{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.detail h2{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.15;letter-spacing:-.02em;margin:20px 0 16px;color:var(--azul)}
+.detail.alt h2{color:var(--azul-oscuro)}
+.detail .intro p{margin:0 0 14px;font-size:1.05rem}
+.detail .card h3{margin:0 0 12px;font-size:1.1rem}
+.detail .card h3:not(:first-child){margin-top:28px}
+.checks{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.checks li{position:relative;padding-left:28px}
+.checks li::before{content:"";position:absolute;left:0;top:.45em;width:14px;height:8px;border-left:3px solid var(--azul);border-bottom:3px solid var(--azul);transform:rotate(-45deg) translateY(-2px)}
+.detail .card:hover{transform:none;box-shadow:0 2px 10px rgba(26,61,92,.08)}
+@media (max-width:820px){
+  .detail .container{grid-template-columns:1fr;gap:32px}
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <a href="index.html" class="logo" aria-label="Vitalmed, inicio">
+      <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="8" fill="#fff"/><path d="M13 8h6v5h5v6h-5v5h-6v-5H8v-6h5z" fill="#4180AB"/></svg>
+      vitalmed
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="especialidades.html" aria-current="page">Especialidades</a></li>
+        <li><a href="equipo.html">Equipo</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <h1>Nuestras especialidades</h1>
+      <p>Conocé en detalle cada área de Vitalmed: qué atendemos, cómo trabajamos y en qué casos conviene consultar.</p>
+      <ul class="pills">
+        <li><a href="#clinica-medica">Clínica médica</a></li>
+        <li><a href="#pediatria">Pediatría</a></li>
+        <li><a href="#cardiologia">Cardiología</a></li>
+        <li><a href="#kinesiologia">Kinesiología</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="detail" id="clinica-medica">
+    <div class="container">
+      <div class="intro">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M10 13v3a4 4 0 0 0 8 0v-1"/><circle cx="18" cy="12" r="2"/></svg></div>
+        <h2>Clínica médica</h2>
+        <p>Es la puerta de entrada a tu salud. El médico clínico evalúa tu estado general, detecta problemas a tiempo y coordina estudios o derivaciones con otros especialistas cuando hace falta.</p><p>Trabajamos con una mirada integral: revisamos tu historial, tus hábitos y tus antecedentes para armar un plan de seguimiento claro y adaptado a vos.</p>
+      </div>
+      <article class="card">
+        <h3>Qué atendemos</h3>
+        <ul class="checks"><li>Controles periódicos y chequeos preventivos</li><li>Certificados de aptitud física y laboral</li><li>Seguimiento de enfermedades crónicas como hipertensión o diabetes</li><li>Indicación e interpretación de análisis de laboratorio</li><li>Derivación a otras especialidades</li></ul>
+        <h3>Cuándo consultar</h3>
+        <ul class="checks"><li>Para un chequeo anual de rutina</li><li>Ante síntomas persistentes como fiebre, cansancio o dolores sin causa clara</li><li>Si necesitás una segunda mirada sobre tus estudios</li><li>Antes de empezar una actividad física exigente</li></ul>
+      </article>
+    </div>
+  </section>
+  <section class="detail alt" id="pediatria">
+    <div class="container">
+      <div class="intro">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/><path d="M10.5 8.5h.01M13.5 8.5h.01"/></svg></div>
+        <h2>Pediatría</h2>
+        <p>Acompañamos a los chicos desde el nacimiento hasta la adolescencia. Nuestros pediatras cuidan su crecimiento y desarrollo, y también orientan a las familias en cada etapa.</p><p>La consulta es tranquila y adaptada a cada edad, para que los chicos se sientan cómodos y los padres puedan hacer todas sus preguntas.</p>
+      </div>
+      <article class="card">
+        <h3>Qué atendemos</h3>
+        <ul class="checks"><li>Control del niño sano: peso, talla y desarrollo</li><li>Plan de vacunación y esquemas al día</li><li>Infecciones frecuentes, fiebre y cuadros respiratorios</li><li>Orientación sobre alimentación y sueño</li><li>Certificados escolares y deportivos</li></ul>
+        <h3>Cuándo consultar</h3>
+        <ul class="checks"><li>Para los controles periódicos según la edad</li><li>Ante fiebre, tos, vómitos o decaimiento</li><li>Si notás cambios en el apetito, el sueño o el comportamiento</li><li>Cuando tengas dudas sobre el desarrollo de tu hijo o hija</li></ul>
+      </article>
+    </div>
+  </section>
+  <section class="detail" id="cardiologia">
+    <div class="container">
+      <div class="intro">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 5.6a5.5 5.5 0 0 0-7.8 0L12 6.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 22l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/><path d="M3 12h5l2-3 3 6 2-3h6"/></svg></div>
+        <h2>Cardiología</h2>
+        <p>Cuidamos la salud de tu corazón y de tus vasos sanguíneos, tanto en prevención como en el seguimiento de afecciones ya diagnosticadas.</p><p>Contamos con estudios no invasivos en el mismo centro, para que puedas hacer la consulta y los controles en una sola visita.</p>
+      </div>
+      <article class="card">
+        <h3>Qué atendemos</h3>
+        <ul class="checks"><li>Evaluación del riesgo cardiovascular</li><li>Electrocardiograma y control de presión arterial</li><li>Seguimiento de hipertensión y arritmias</li><li>Estudios cardiológicos previos a cirugías o deportes</li><li>Control posterior a eventos cardíacos</li></ul>
+        <h3>Cuándo consultar</h3>
+        <ul class="checks"><li>Si tenés antecedentes familiares de enfermedad cardíaca</li><li>Ante palpitaciones, falta de aire o dolor en el pecho</li><li>Si tenés la presión alta o colesterol elevado</li><li>Después de los 40 años, como control preventivo</li></ul>
+      </article>
+    </div>
+  </section>
+  <section class="detail alt" id="kinesiologia">
+    <div class="container">
+      <div class="intro">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="4.5" r="2"/><path d="M12 7v6M8 21l4-8 4 8M6 10l6-1 6 1"/></svg></div>
+        <h2>Kinesiología</h2>
+        <p>Te ayudamos a recuperar movilidad, aliviar el dolor y volver a tus actividades. Cada tratamiento se arma a partir de una evaluación y se ajusta a medida que avanzás.</p><p>Trabajamos junto con los médicos tratantes para que tu rehabilitación esté alineada con tu diagnóstico.</p>
+      </div>
+      <article class="card">
+        <h3>Qué atendemos</h3>
+        <ul class="checks"><li>Rehabilitación posterior a lesiones y cirugías</li><li>Dolor de espalda, cuello y articulaciones</li><li>Fisioterapia y ejercicio terapéutico</li><li>Rehabilitación respiratoria</li><li>Recuperación deportiva</li></ul>
+        <h3>Cuándo consultar</h3>
+        <ul class="checks"><li>Después de una lesión, fractura o cirugía</li><li>Si tenés dolor muscular o articular que se repite</li><li>Cuando tu médico te indique rehabilitación</li><li>Si querés prevenir lesiones en tu actividad deportiva</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="container">
+      <h2>¿Listo para tu consulta?</h2>
+      <p>Escribinos y coordinamos el turno con la especialidad que necesitás.</p>
+      <a href="mailto:turnos@vitalmed.com.ar" class="btn btn-cta">Sacar turno</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="logo" aria-label="Vitalmed, inicio">vitalmed</a>
+        <p style="margin-top:12px">Centro médico integral para toda la familia.</p>
+      </div>
+      <div>
+        <h3>Dirección</h3>
+        <address>Av. Santa Fe 24550<br>CABA</address>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <p><a href="tel:+541148001234">011-4800-1234</a><br><a href="mailto:turnos@vitalmed.com.ar">turnos@vitalmed.com.ar</a></p>
+      </div>
+      <div>
+        <h3>Horarios</h3>
+        <p>Lunes a viernes: 8 a 20 hs<br>Sábados: 8 a 13 hs</p>
+      </div>
+    </div>
+    <p class="copy">© 2026 Vitalmed. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<script>
+  const btn = document.getElementById('menuBtn');
+  const nav = document.getElementById('nav');
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
+  });
+  nav.addEventListener('click', e => {
+    if (e.target.tagName === 'A') {
+      nav.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+  });
+</script>
+</body>
+</html>

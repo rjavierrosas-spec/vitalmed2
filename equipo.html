@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Equipo médico | Vitalmed</title>
+<meta name="description" content="Conocé al equipo médico de Vitalmed: profesionales de clínica médica, pediatría, cardiología y kinesiología.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.member{padding:0;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--azul-claro);box-shadow:none}
+.member:hover{box-shadow:0 12px 28px rgba(26,61,92,.14)}
+.photo{aspect-ratio:1/1;background:var(--azul-claro);display:grid;place-items:end center;color:var(--azul);overflow:hidden}
+.photo svg{width:78%;height:auto;display:block}
+.member .info{padding:24px 24px 28px}
+.member h3{margin:0 0 4px;font-size:1.2rem;color:var(--azul)}
+.member .role{display:block;margin-bottom:12px;font-weight:700;color:var(--azul-oscuro)}
+.member p{margin:0;font-size:.98rem}
+.team{background:var(--blanco)}
+@media (max-width:960px){.team-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.team-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <a href="index.html" class="logo" aria-label="Vitalmed, inicio">
+      <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="8" fill="#fff"/><path d="M13 8h6v5h5v6h-5v5h-6v-5H8v-6h5z" fill="#4180AB"/></svg>
+      vitalmed
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="especialidades.html">Especialidades</a></li>
+        <li><a href="equipo.html" aria-current="page">Equipo</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <h1>Nuestro equipo médico</h1>
+      <p>Profesionales que combinan formación, experiencia y trato cercano para acompañarte en cada consulta.</p>
+    </div>
+  </section>
+
+  <section class="team" id="equipo">
+    <div class="container">
+      <div class="team-grid">
+        <article class="card member">
+          <div class="photo" role="img" aria-label="Foto de Dra. Marina Sosa (próximamente)"><svg viewBox="0 0 200 200" fill="currentColor" aria-hidden="true"><circle cx="100" cy="72" r="38"/><path d="M20 200c0-46 36-76 80-76s80 30 80 76z"/></svg></div>
+          <div class="info">
+            <h3>Dra. Marina Sosa</h3>
+            <span class="role">Clínica médica</span>
+            <p>Médica clínica con foco en prevención y seguimiento de enfermedades crónicas. Dedica tiempo a explicar cada diagnóstico con palabras claras.</p>
+          </div>
+        </article>
+        <article class="card member">
+          <div class="photo" role="img" aria-label="Foto de Dr. Andrés Villalba (próximamente)"><svg viewBox="0 0 200 200" fill="currentColor" aria-hidden="true"><circle cx="100" cy="72" r="38"/><path d="M20 200c0-46 36-76 80-76s80 30 80 76z"/></svg></div>
+          <div class="info">
+            <h3>Dr. Andrés Villalba</h3>
+            <span class="role">Pediatría</span>
+            <p>Pediatra con trayectoria en controles de niño sano y desarrollo infantil. Acompaña a las familias desde los primeros meses hasta la adolescencia.</p>
+          </div>
+        </article>
+        <article class="card member">
+          <div class="photo" role="img" aria-label="Foto de Dra. Julieta Ferrer (próximamente)"><svg viewBox="0 0 200 200" fill="currentColor" aria-hidden="true"><circle cx="100" cy="72" r="38"/><path d="M20 200c0-46 36-76 80-76s80 30 80 76z"/></svg></div>
+          <div class="info">
+            <h3>Dra. Julieta Ferrer</h3>
+            <span class="role">Cardiología</span>
+            <p>Cardióloga especializada en riesgo cardiovascular e hipertensión. Trabaja en la prevención para que los controles lleguen antes que los problemas.</p>
+          </div>
+        </article>
+        <article class="card member">
+          <div class="photo" role="img" aria-label="Foto de Lic. Martín Quiroga (próximamente)"><svg viewBox="0 0 200 200" fill="currentColor" aria-hidden="true"><circle cx="100" cy="72" r="38"/><path d="M20 200c0-46 36-76 80-76s80 30 80 76z"/></svg></div>
+          <div class="info">
+            <h3>Lic. Martín Quiroga</h3>
+            <span class="role">Kinesiología</span>
+            <p>Kinesiólogo con experiencia en rehabilitación de lesiones y recuperación deportiva. Diseña planes de ejercicio que se ajustan a cada etapa.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="logo" aria-label="Vitalmed, inicio">vitalmed</a>
+        <p style="margin-top:12px">Centro médico integral para toda la familia.</p>
+      </div>
+      <div>
+        <h3>Dirección</h3>
+        <address>Av. Santa Fe 24550<br>CABA</address>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <p><a href="tel:+541148001234">011-4800-1234</a><br><a href="mailto:turnos@vitalmed.com.ar">turnos@vitalmed.com.ar</a></p>
+      </div>
+      <div>
+        <h3>Horarios</h3>
+        <p>Lunes a viernes: 8 a 20 hs<br>Sábados: 8 a 13 hs</p>
+      </div>
+    </div>
+    <p class="copy">© 2026 Vitalmed. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<script>
+  const btn = document.getElementById('menuBtn');
+  const nav = document.getElementById('nav');
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
+  });
+  nav.addEventListener('click', e => {
+    if (e.target.tagName === 'A') {
+      nav.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+  });
+</script>
+</body>
+</html>
